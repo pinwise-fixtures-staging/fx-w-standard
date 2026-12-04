@@ -8,6 +8,6 @@
     "test": "node --test"
   },
   "dependencies": {
-    "esbuild": "0.21.5"
+    "esbuild": "0.28.2"
   }
 }
