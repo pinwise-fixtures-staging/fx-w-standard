@@ -1,0 +1,13 @@
+{
+  "name": "fx-w-standard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "pinwise fixture: a build tool on an old version, used by a small bundling helper",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "esbuild": "0.21.5"
+  }
+}
